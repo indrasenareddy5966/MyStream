@@ -1,0 +1,7 @@
+node_nodules/
+.env
+venv/
+env/
+migrations/
+.env
+__pycache__/
